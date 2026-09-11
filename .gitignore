@@ -1,0 +1,15 @@
+# 登录凭据, 绝对不要提交
+cookie.txt
+
+# 登录过程产生的临时图片
+captcha.jpg
+wx_qr.jpg
+
+# 编辑器/系统
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+
+# Remember 插件的工作目录(会话记录)
+.remember/
